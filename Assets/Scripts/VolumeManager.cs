@@ -1,0 +1,37 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class VolumeManager : MonoBehaviour
+{
+    public Slider volumeSlider;
+
+    void Start()
+    {
+        if (!PlayerPrefs.HasKey("savedVolume"))
+        {
+            PlayerPrefs.SetFloat("savedVolume", 1);
+            Load();
+        }
+        else
+        {
+            Load();
+        }
+    }
+
+    public void ChangeVolume()
+    {
+        AudioListener.volume = volumeSlider.value;
+        Save();
+    }
+
+    public void Load()
+    {
+        volumeSlider.value = PlayerPrefs.GetFloat("savedVolume");
+        AudioListener.volume = volumeSlider.value;
+    }
+
+    public void Save()
+    {
+        PlayerPrefs.SetFloat("savedValume", volumeSlider.value);
+    }
+}

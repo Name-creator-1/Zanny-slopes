@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: e295648c177b07748b5db4746e845a4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9121893490300041851
+    second: Zany Slopes_ Icy Pixel Logo_0
+  - first:
+      213: -8692457630865035486
+    second: Zany Slopes_ Icy Pixel Logo_1
+  - first:
+      213: -9010434594616540986
+    second: Zany Slopes_ Icy Pixel Logo_2
+  - first:
+      213: 7460271662081095743
+    second: Zany Slopes_ Icy Pixel Logo_3
+  - first:
+      213: -1040487406545063208
+    second: Zany Slopes_ Icy Pixel Logo_4
+  - first:
+      213: 968462560697836593
+    second: Zany Slopes_ Icy Pixel Logo_5
+  - first:
+      213: 2097110861863203400
+    second: Zany Slopes_ Icy Pixel Logo_6
+  - first:
+      213: 2084532846377444181
+    second: Zany Slopes_ Icy Pixel Logo_7
+  - first:
+      213: 4122709704271625094
+    second: Zany Slopes_ Icy Pixel Logo_8
+  - first:
+      213: 6846839424670444077
+    second: Zany Slopes_ Icy Pixel Logo_9
+  - first:
+      213: 2198269586075911355
+    second: Zany Slopes_ Icy Pixel Logo_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2066
+        height: 754
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a3840bcc9779e70800000000000000
+      internalID: 9121893490300041851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 582
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fe72fd6df2e5780800000000000000
+      internalID: -8692457630865035486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 304
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c08dfbb97184f280800000000000000
+      internalID: -9010434594616540986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 311
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38b14aec85388760800000000000000
+      internalID: 7460271662081095743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 270
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d23d9b67327f81f0800000000000000
+      internalID: -1040487406545063208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 126
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134e8ac519ba07d00800000000000000
+      internalID: 968462560697836593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_6
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 129
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84238f7c73f6a1d10800000000000000
+      internalID: 2097110861863203400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_7
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 135
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55326f6549fbdec10800000000000000
+      internalID: 2084532846377444181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b7a2b02aec63930800000000000000
+      internalID: 4122709704271625094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 25
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a2f9d3e2cd40f50800000000000000
+      internalID: 6846839424670444077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zany Slopes_ Icy Pixel Logo_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb48996aa82d18e10800000000000000
+      internalID: 2198269586075911355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zany Slopes_ Icy Pixel Logo_0: 9121893490300041851
+      Zany Slopes_ Icy Pixel Logo_1: -8692457630865035486
+      Zany Slopes_ Icy Pixel Logo_10: 2198269586075911355
+      Zany Slopes_ Icy Pixel Logo_2: -9010434594616540986
+      Zany Slopes_ Icy Pixel Logo_3: 7460271662081095743
+      Zany Slopes_ Icy Pixel Logo_4: -1040487406545063208
+      Zany Slopes_ Icy Pixel Logo_5: 968462560697836593
+      Zany Slopes_ Icy Pixel Logo_6: 2097110861863203400
+      Zany Slopes_ Icy Pixel Logo_7: 2084532846377444181
+      Zany Slopes_ Icy Pixel Logo_8: 4122709704271625094
+      Zany Slopes_ Icy Pixel Logo_9: 6846839424670444077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
