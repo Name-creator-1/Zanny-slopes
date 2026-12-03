@@ -10,8 +10,12 @@ public class TimerManager : MonoBehaviour
     private float elapsedTime;
     private bool timerRunning = true;
 
+    public GameObject skier;
+    private PlayerControls playerControls;
+
     void Start()
     {
+        playerControls = skier.GetComponent<PlayerControls>();
         int sceneIndex = SceneManager.GetActiveScene().buildIndex;
         string slope = "SLOPE " + sceneIndex.ToString();
         slopeNumber.text = slope;
@@ -19,6 +23,11 @@ public class TimerManager : MonoBehaviour
 
     void Update()
     {
+        if (!playerControls.hasStarted)
+        {
+            return;
+        }
+
         if (timerRunning)
         {
             elapsedTime += Time.deltaTime;

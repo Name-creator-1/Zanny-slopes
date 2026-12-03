@@ -33525,6 +33525,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimerManager
   timerText: {fileID: 666852708}
   slopeNumber: {fileID: 523054254}
+  skier: {fileID: 1125748265}
 --- !u!4 &1309035508
 Transform:
   m_ObjectHideFlags: 0
